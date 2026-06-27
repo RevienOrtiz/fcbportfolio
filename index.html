@@ -1,0 +1,86 @@
+<!-- !DOCTYPE html - Informs our browser that the document type of this file is html.  -->
+
+<!DOCTYPE html>
+<!-- html tells that the code is wrapped inside are written in HTML -->
+
+<html>
+<!-- <head> usually contains elements that cannot be seen on the web page and contains the configurations or information about our website-->
+
+	<head>
+		<!-- <meta> contains information that will be used for our webpage.  -->
+		<meta charset="utf-8">
+		<!-- Is used for mobile responsiveness -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- title is used to set the name of the webpage (webpage name) -->
+		<title>Revien | Web Developer Portfolio</title>
+
+		<!-- google font links -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+		<!-- BOOTSTRAP -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+		<!-- linking external css -->
+		<link rel="stylesheet" type="text/css" href="./index.css">
+
+	</head>
+
+	<!-- <body> contains the elements or components that will be visible in our webpage. -->
+	<body>
+		<!-- <div> element is used to create a container in our webpage. Is also used to group elements. -->
+
+		<!-- class is an example of attribute. Class attribute is used to identify our element. -->
+		<!-- Attributes are additional properties that we add to our elements. -->
+		<div class="container-fluid">
+			<!-- section is the same w/ div, the difference is the name. -->
+			<section id="landing" class="text-center mt-5">
+				<!-- Heading/Header elements. -->
+				<!-- h1 is used to create header elements. There are 6 types of headers from h1 to h6. -->
+				<h1>Full Stack Web Developer</h1>
+					<!-- Paragraph Elements: -->
+				<p>Hi! My name is <strong>Revien</strong> and I love building things from scratch.</p>
+
+				<!-- Adding Image -->
+				<!-- <img> automatically comes with src(source) attr. where we define the url of the image that will be shown in the image tag. -->
+				<!-- ./ means that on the same folder
+					 -->
+				<img src="./images/photo_2026-05-24_18-11-49.jpg" id="profile" class="image-fluid">
+
+				<!-- This a hyperlink -->
+				<!-- Anchors will allow us to add a link that will redirect us to another page of our website or another website. -->
+				<!-- href attr / hypertext reference / defines the destination where we will be directed -->
+
+				<a href="https://github.com/RevienOrtiz" class="btn btn-success mt-3"> Let's work together!</a>
+			</section>
+		</div>
+		<!-- footer element used to contain footer elements. -->
+		<footer class="fixed-bottom">
+			<a href="https://zuitt.co/?referral=2402-org-ali" target="_blank">
+				<i class="fa-solid fa-globe"></i>
+			</a>
+			<a href="https://www.facebook.com/revienpertis.ortiz/">
+				<i class="fa-brands fa-facebook"></i>
+			</a>
+			<a href="https://twitter.com">
+				<i class="fa-brands fa-twitter"></i>
+			</a>
+			<a href="https://instagram.com">
+				<i class="fa-brands fa-instagram"></i>
+			</a>
+			<a href="https://tiktok.com">
+				<i class="fa-brands fa-tiktok"></i>
+			</a>
+			<a href="https://github.com/RevienOrtiz">
+				<i class="fa-brands fa-github"></i>
+			</a>
+		
+
+		</footer>
+		<!-- FontAwesome -->
+		<script src="https://kit.fontawesome.com/c338ce53ff.js" crossorigin="anonymous"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+	</body>
+</html>
